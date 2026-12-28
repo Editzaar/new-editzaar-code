@@ -34,8 +34,8 @@ messaging.onBackgroundMessage(function (payload) {
 
   const title   = (payload.notification && payload.notification.title)  || 'Editzaar';
   const body    = (payload.notification && payload.notification.body)   || '';
-  const icon    = '/media/fav-logo.png';
-  const badge   = '/media/fav-logo.png';
+  const icon    = '/media/favicon-192x192.png';
+  const badge   = '/media/favicon-96x96.png';
   const clickUrl = (payload.data && payload.data.url) || '/dashboard/index.html';
 
   const options = {

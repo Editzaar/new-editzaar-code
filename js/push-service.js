@@ -123,8 +123,8 @@
         headings: { en: opts.title || 'Editzaar Agency' },
         contents: { en: opts.message || '' },
         url: opts.url || 'https://editzaar.in',
-        chrome_web_icon: opts.icon || 'https://editzaar.in/media/fav-logo.png',
-        firefox_icon: opts.icon || 'https://editzaar.in/media/fav-logo.png'
+        chrome_web_icon: opts.icon || 'https://editzaar.in/media/favicon-192x192.png',
+        firefox_icon: opts.icon || 'https://editzaar.in/media/favicon-192x192.png'
       };
 
       if (opts.bigPicture) {
